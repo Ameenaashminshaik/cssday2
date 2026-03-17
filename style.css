@@ -1,0 +1,33 @@
+.container{
+    /* border: 2px solid purple; */
+    height: 700px;
+    margin: 80px;
+    padding-left: 50px;
+}
+.container-1{
+    display: inline-block;
+    width: 300px;
+    /* height: 600px; */
+    /* border: 2px solid black; */
+}
+.container-2{
+    display: inline-block;
+    width: 300px;
+    /* height: 600px; */
+    /* border: 2px solid black; */
+}
+.container-3{
+    display: inline-block;
+    width: 300px;
+    /* height: 600px; */
+    /* border: 2px solid black; */
+}
+.container-4{
+    display: inline-block;
+    width: 300px;
+    /* height: 600px; */
+    /* border: 2px solid black; */
+}
+img{
+    width: 100%;
+}
